@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ترجمة الكلمات</title>
+  <link rel="icon" type="image/png" href="icons/website_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-group">
+      <a href="index.html" class="back-btn">رجوع</a>
+      <a href="index.html" class="brand-link">
+        <img src="icons/website_logo.png" alt="شعار مترجم الإشارة" class="brand-logo brand-logo--sm" />
+        <span class="logo">ترجمة الكلمات</span>
+      </a>
+    </div>
+    <div class="nav-group">
+      <span class="status-badge" id="statusText">بيحمل النظام...</span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Camera + Landmarks (Right in RTL) -->
+    <div class="camera-card">
+      <div class="video-wrapper">
+        <video id="webcam" autoplay playsinline></video>
+        <canvas id="overlay" width="640" height="480"></canvas>
+      </div>
+    </div>
+
+    <!-- Predicted Word + Confidence (Left in RTL) -->
+    <div class="side-panel">
+      <div class="panel-card">
+        <div class="row-between">
+          <span>الكلمة المتوقعة</span>
+          <span class="badge" id="confBadge">--</span>
+        </div>
+        <div id="predictedWord" class="big-word">؟</div>
+        <div class="row-between center">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="words.js"></script>
+</body>
+</html>

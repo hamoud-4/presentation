@@ -1,0 +1,320 @@
+[
+  {
+    "index": 0,
+    "sign_id": 1,
+    "english": "pulse",
+    "arabic": "دقات القلب"
+  },
+  {
+    "index": 1,
+    "sign_id": 2,
+    "english": "analysis",
+    "arabic": "تحليل"
+  },
+  {
+    "index": 2,
+    "sign_id": 3,
+    "english": "analysis laboratory",
+    "arabic": "معمل تحاليل"
+  },
+  {
+    "index": 3,
+    "sign_id": 4,
+    "english": "headache",
+    "arabic": "صداع"
+  },
+  {
+    "index": 4,
+    "sign_id": 5,
+    "english": "medicine",
+    "arabic": "دوا"
+  },
+  {
+    "index": 5,
+    "sign_id": 6,
+    "english": "sick",
+    "arabic": "تعبان"
+  },
+  {
+    "index": 6,
+    "sign_id": 7,
+    "english": "hearing hindrance",
+    "arabic": "إعاقة سمعية"
+  },
+  {
+    "index": 7,
+    "sign_id": 8,
+    "english": "eat",
+    "arabic": "ياكل"
+  },
+  {
+    "index": 8,
+    "sign_id": 9,
+    "english": "drink",
+    "arabic": "يشرب"
+  },
+  {
+    "index": 9,
+    "sign_id": 10,
+    "english": "sleep",
+    "arabic": "ينام"
+  },
+  {
+    "index": 10,
+    "sign_id": 11,
+    "english": "wake up",
+    "arabic": "يصحى"
+  },
+  {
+    "index": 11,
+    "sign_id": 12,
+    "english": "build",
+    "arabic": "يبني"
+  },
+  {
+    "index": 12,
+    "sign_id": 13,
+    "english": "walk",
+    "arabic": "يمشي"
+  },
+  {
+    "index": 13,
+    "sign_id": 14,
+    "english": "love",
+    "arabic": "بحب"
+  },
+  {
+    "index": 14,
+    "sign_id": 15,
+    "english": "hate",
+    "arabic": "بكره"
+  },
+  {
+    "index": 15,
+    "sign_id": 16,
+    "english": "plant",
+    "arabic": "يزرع"
+  },
+  {
+    "index": 16,
+    "sign_id": 17,
+    "english": "think",
+    "arabic": "بيفكر"
+  },
+  {
+    "index": 17,
+    "sign_id": 18,
+    "english": "help",
+    "arabic": "بيساعد"
+  },
+  {
+    "index": 18,
+    "sign_id": 19,
+    "english": "call",
+    "arabic": "بينادي"
+  },
+  {
+    "index": 19,
+    "sign_id": 20,
+    "english": "family",
+    "arabic": "عيلة"
+  },
+  {
+    "index": 20,
+    "sign_id": 21,
+    "english": "father",
+    "arabic": "بابا"
+  },
+  {
+    "index": 21,
+    "sign_id": 22,
+    "english": "mother",
+    "arabic": "ماما"
+  },
+  {
+    "index": 22,
+    "sign_id": 23,
+    "english": "sister",
+    "arabic": "أخت"
+  },
+  {
+    "index": 23,
+    "sign_id": 24,
+    "english": "brother",
+    "arabic": "أخ"
+  },
+  {
+    "index": 24,
+    "sign_id": 25,
+    "english": "beautiful",
+    "arabic": "حلو"
+  },
+  {
+    "index": 25,
+    "sign_id": 26,
+    "english": "deranged",
+    "arabic": "متلخبط"
+  },
+  {
+    "index": 26,
+    "sign_id": 27,
+    "english": "happy",
+    "arabic": "مبسوط"
+  },
+  {
+    "index": 27,
+    "sign_id": 28,
+    "english": "sad",
+    "arabic": "زعلان"
+  },
+  {
+    "index": 28,
+    "sign_id": 29,
+    "english": "ambitious",
+    "arabic": "طموح"
+  },
+  {
+    "index": 29,
+    "sign_id": 30,
+    "english": "generous",
+    "arabic": "كريم"
+  },
+  {
+    "index": 30,
+    "sign_id": 31,
+    "english": "liar",
+    "arabic": "كداب"
+  },
+  {
+    "index": 31,
+    "sign_id": 32,
+    "english": "humble",
+    "arabic": "متواضع"
+  },
+  {
+    "index": 32,
+    "sign_id": 33,
+    "english": "crying",
+    "arabic": "بيعيط"
+  },
+  {
+    "index": 33,
+    "sign_id": 34,
+    "english": "intelligent",
+    "arabic": "ذكي"
+  },
+  {
+    "index": 34,
+    "sign_id": 35,
+    "english": "here",
+    "arabic": "هنا"
+  },
+  {
+    "index": 35,
+    "sign_id": 36,
+    "english": "left",
+    "arabic": "شمال"
+  },
+  {
+    "index": 36,
+    "sign_id": 37,
+    "english": "right",
+    "arabic": "يمين"
+  },
+  {
+    "index": 37,
+    "sign_id": 38,
+    "english": "welcome",
+    "arabic": "أهلاً وسهلاً"
+  },
+  {
+    "index": 38,
+    "sign_id": 39,
+    "english": "greeting",
+    "arabic": "السلام عليكم"
+  },
+  {
+    "index": 39,
+    "sign_id": 40,
+    "english": "here you are",
+    "arabic": "اتفضل"
+  },
+  {
+    "index": 40,
+    "sign_id": 41,
+    "english": "thanks",
+    "arabic": "شكراً"
+  },
+  {
+    "index": 41,
+    "sign_id": 42,
+    "english": "fault",
+    "arabic": "عيب"
+  },
+  {
+    "index": 42,
+    "sign_id": 43,
+    "english": "gift",
+    "arabic": "هدية"
+  },
+  {
+    "index": 43,
+    "sign_id": 44,
+    "english": "house",
+    "arabic": "بيت"
+  },
+  {
+    "index": 44,
+    "sign_id": 45,
+    "english": "room",
+    "arabic": "أوضة"
+  },
+  {
+    "index": 45,
+    "sign_id": 46,
+    "english": "telephone",
+    "arabic": "تليفون"
+  },
+  {
+    "index": 46,
+    "sign_id": 47,
+    "english": "electrics",
+    "arabic": "كهربا"
+  },
+  {
+    "index": 47,
+    "sign_id": 48,
+    "english": "engineer",
+    "arabic": "مهندس"
+  },
+  {
+    "index": 48,
+    "sign_id": 49,
+    "english": "barber",
+    "arabic": "حلاق"
+  },
+  {
+    "index": 49,
+    "sign_id": 50,
+    "english": "carpenter",
+    "arabic": "نجار"
+  },
+  {
+    "index": 50,
+    "sign_id": 51,
+    "english": "teacher",
+    "arabic": "مدرس"
+  },
+  {
+    "index": 51,
+    "sign_id": 52,
+    "english": "doctor",
+    "arabic": "دكتور"
+  },
+  {
+    "index": 52,
+    "sign_id": 53,
+    "english": "orderly",
+    "arabic": "ممرض"
+  }
+]

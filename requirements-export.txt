@@ -1,0 +1,2 @@
+# Optional model exporter. Install with --no-deps; see USER_GUIDE.md.
+tensorflowjs==4.22.0
